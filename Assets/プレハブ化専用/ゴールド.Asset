@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcd94297348057d4c97f7ac3f7840190, type: 3}
+  m_Name: "\u30B4\u30FC\u30EB\u30C9"
+  m_EditorClassIdentifier: 
+  itemName: "\u30B4\u30FC\u30EB\u30C9"
+  icon: {fileID: 21300000, guid: 0152ab5fc9d364a419c3537877ea33d7, type: 3}
+  lightRange: 4
+  lightIntensity: 2
+  flamePrefab: {fileID: 0}
+  lightColor: {r: 1, g: 1, b: 1, a: 1}
+  description: "\u30B4\u30FC\u30EB\u30C9"
+  worldPrefab: {fileID: 7115979694076548537, guid: f6e1254df2dd3ff439bed32ed3e269d3, type: 3}
+  worldRotationOffset: {x: 3, y: 6, z: 1}
+  worldPositionOffset: {x: 0, y: 5, z: 0}
+  worldScale: {x: 0.5, y: 0.5, z: 0.5}
